@@ -1,0 +1,17 @@
+# Build files
+build/
+
+# Python virtual environment
+.venv/
+
+# Temporary editor files
+*.swp
+*.swo
+
+# Compiled files
+*.o
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
